@@ -15,6 +15,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 OUTPUT = Path(r"D:\移动应用开发\MusicCloudFinal\2025309431-王修杰-移动应用开发期末项目.zip")
 REPO_OUTPUT = REPO / "docs" / OUTPUT.name
+OUTPUT_CHECKSUM = OUTPUT.with_name(OUTPUT.name + ".sha256")
+REPO_OUTPUT_CHECKSUM = REPO_OUTPUT.with_name(REPO_OUTPUT.name + ".sha256")
 ROOT_NAME = "2025309431-王修杰-移动应用开发期末项目"
 
 EXCLUDED_DIRS = {"unpackage", "node_modules", ".edge-headless", "__pycache__", ".git"}
@@ -143,8 +145,13 @@ def main() -> None:
 
     REPO_OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(OUTPUT, REPO_OUTPUT)
+    checksum_text = f"{sha256(OUTPUT)}  {OUTPUT.name}\n"
+    OUTPUT_CHECKSUM.write_text(checksum_text, encoding="utf-8")
+    REPO_OUTPUT_CHECKSUM.write_text(checksum_text, encoding="utf-8")
     print(OUTPUT)
     print(REPO_OUTPUT)
+    print(OUTPUT_CHECKSUM)
+    print(REPO_OUTPUT_CHECKSUM)
 
 
 if __name__ == "__main__":
