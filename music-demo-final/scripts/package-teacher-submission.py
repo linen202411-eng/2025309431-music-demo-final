@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import os
+import shutil
 import subprocess
 import zipfile
 from datetime import datetime
@@ -123,24 +124,27 @@ def main() -> None:
     for path, arcname in files:
         checksum_lines.append(f"{sha256(path)}  {arcname.removeprefix(ROOT_NAME + '/')}")
 
-    for target in (OUTPUT, REPO_OUTPUT):
-        target.parent.mkdir(parents=True, exist_ok=True)
-        with zipfile.ZipFile(
-            target,
-            "w",
-            compression=zipfile.ZIP_DEFLATED,
-            compresslevel=9,
-            strict_timestamps=False,
-        ) as archive:
-            archive.writestr(f"{ROOT_NAME}/README.md", readme_text.encode("utf-8"))
-            archive.writestr(f"{ROOT_NAME}/VERSION.txt", version_text.encode("utf-8"))
-            for path, arcname in files:
-                archive.write(path, arcname)
-            archive.writestr(
-                f"{ROOT_NAME}/SHA256SUMS.txt",
-                ("\n".join(checksum_lines) + "\n").encode("utf-8"),
-            )
-        print(target)
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(
+        OUTPUT,
+        "w",
+        compression=zipfile.ZIP_DEFLATED,
+        compresslevel=9,
+        strict_timestamps=False,
+    ) as archive:
+        archive.writestr(f"{ROOT_NAME}/README.md", readme_text.encode("utf-8"))
+        archive.writestr(f"{ROOT_NAME}/VERSION.txt", version_text.encode("utf-8"))
+        for path, arcname in files:
+            archive.write(path, arcname)
+        archive.writestr(
+            f"{ROOT_NAME}/SHA256SUMS.txt",
+            ("\n".join(checksum_lines) + "\n").encode("utf-8"),
+        )
+
+    REPO_OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(OUTPUT, REPO_OUTPUT)
+    print(OUTPUT)
+    print(REPO_OUTPUT)
 
 
 if __name__ == "__main__":
