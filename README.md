@@ -57,8 +57,7 @@ music-demo-final/
 ├─ uniCloud-aliyun/
 │  ├─ cloudfunctions/music_service/
 │  └─ database/                集合 Schema 与索引
-├─ scripts/                    自动化截图、云函数本地测试和报告生成脚本
-└─ 验收截图/                   H5、微信开发者工具真实运行截图与记录
+└─ scripts/                    自动化截图、云函数本地测试和报告生成脚本
 ```
 
 ## 运行步骤
