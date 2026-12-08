@@ -1,0 +1,10 @@
+unpackage/
+node_modules/
+.edge-headless/
+.hbuilderx/
+.git/
+__pycache__/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

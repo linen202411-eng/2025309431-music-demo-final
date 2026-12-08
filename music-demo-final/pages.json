@@ -1,0 +1,68 @@
+{
+  "pages": [
+    {
+      "path": "pages/ad/ad",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "启动广告",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/discover/discover",
+      "style": {
+        "navigationBarTitleText": "发现音乐"
+      }
+    },
+    {
+      "path": "pages/playlist/playlist",
+      "style": {
+        "navigationBarTitleText": "歌单详情"
+      }
+    },
+    {
+      "path": "pages/search/search",
+      "style": {
+        "navigationBarTitleText": "搜索歌曲"
+      }
+    },
+    {
+      "path": "pages/my/my",
+      "style": {
+        "navigationBarTitleText": "我的音乐"
+      }
+    },
+    {
+      "path": "pages/player/player",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "正在播放",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/map/map",
+      "style": {
+        "navigationBarTitleText": "音乐地图"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "练习账号"
+      }
+    },
+    {
+      "path": "pages/my-playlist/my-playlist",
+      "style": {
+        "navigationBarTitleText": "我的歌单"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "云音乐",
+    "navigationBarBackgroundColor": "#0d1020",
+    "backgroundColor": "#0d1020"
+  }
+}

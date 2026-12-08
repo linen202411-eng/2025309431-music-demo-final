@@ -1,0 +1,177 @@
+{
+  "generatedAt": "2026-12-08T00:27:04.155Z",
+  "scope": "云函数业务逻辑本地内存仓储测试，不代表 uniCloud 线上服务空间联调结果",
+  "total": 21,
+  "passed": 21,
+  "failed": 0,
+  "records": [
+    {
+      "id": "CF-01",
+      "name": "注册练习账号A",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "账号A注册成功并获得会话",
+      "pass": true
+    },
+    {
+      "id": "CF-02",
+      "name": "拒绝重复账号",
+      "category": "异常",
+      "expected": "符合预期",
+      "actual": "该账号已被使用，请更换练习账号",
+      "pass": true
+    },
+    {
+      "id": "CF-03",
+      "name": "拒绝错误密码",
+      "category": "异常",
+      "expected": "符合预期",
+      "actual": "账号或密码错误，请重新输入",
+      "pass": true
+    },
+    {
+      "id": "CF-04",
+      "name": "正确账号密码登录",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "登录成功并签发新会话",
+      "pass": true
+    },
+    {
+      "id": "CF-05",
+      "name": "登录令牌识别当前用户",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "当前用户为 student_a",
+      "pass": true
+    },
+    {
+      "id": "CF-06",
+      "name": "无效令牌拒绝访问",
+      "category": "异常",
+      "expected": "符合预期",
+      "actual": "登录状态已失效，请重新登录",
+      "pass": true
+    },
+    {
+      "id": "CF-07",
+      "name": "新增收藏",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "收藏写入成功",
+      "pass": true
+    },
+    {
+      "id": "CF-08",
+      "name": "重复收藏不重复写入",
+      "category": "边界",
+      "expected": "符合预期",
+      "actual": "重复收藏被识别",
+      "pass": true
+    },
+    {
+      "id": "CF-09",
+      "name": "查询本人收藏列表",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "收藏列表仅含本人1条记录",
+      "pass": true
+    },
+    {
+      "id": "CF-10",
+      "name": "记录并查询播放历史",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "最近播放记录可写入并读取",
+      "pass": true
+    },
+    {
+      "id": "CF-11",
+      "name": "创建云歌单",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "歌单创建成功，主键为 playlist-1",
+      "pass": true
+    },
+    {
+      "id": "CF-12",
+      "name": "同一requestId防重复创建",
+      "category": "边界",
+      "expected": "符合预期",
+      "actual": "重复提交返回原歌单，未新增第二条",
+      "pass": true
+    },
+    {
+      "id": "CF-13",
+      "name": "拒绝空歌单标题",
+      "category": "异常",
+      "expected": "符合预期",
+      "actual": "请填写歌单名称",
+      "pass": true
+    },
+    {
+      "id": "CF-14",
+      "name": "拒绝未选择歌曲",
+      "category": "异常",
+      "expected": "符合预期",
+      "actual": "请至少选择一首歌曲",
+      "pass": true
+    },
+    {
+      "id": "CF-15",
+      "name": "拒绝白名单外歌曲",
+      "category": "异常",
+      "expected": "符合预期",
+      "actual": "歌曲不存在或已下架",
+      "pass": true
+    },
+    {
+      "id": "CF-16",
+      "name": "修改本人云歌单",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "标题、简介和歌曲已更新",
+      "pass": true
+    },
+    {
+      "id": "CF-17",
+      "name": "注册练习账号B并验证双账号隔离",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "账号B看不到账号A的歌单",
+      "pass": true
+    },
+    {
+      "id": "CF-18",
+      "name": "拒绝账号B读取账号A歌单",
+      "category": "权限",
+      "expected": "符合预期",
+      "actual": "歌单不存在或无权访问",
+      "pass": true
+    },
+    {
+      "id": "CF-19",
+      "name": "删除本人云歌单",
+      "category": "正常",
+      "expected": "符合预期",
+      "actual": "歌单删除后列表为空",
+      "pass": true
+    },
+    {
+      "id": "CF-20",
+      "name": "退出登录后旧令牌失效",
+      "category": "权限",
+      "expected": "符合预期",
+      "actual": "登录状态已失效，请重新登录",
+      "pass": true
+    },
+    {
+      "id": "CF-21",
+      "name": "拒绝不支持的操作",
+      "category": "异常",
+      "expected": "符合预期",
+      "actual": "不支持的操作",
+      "pass": true
+    }
+  ]
+}

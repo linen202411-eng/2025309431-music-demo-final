@@ -1,0 +1,8 @@
+{
+  "name": "music_service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "云音乐账号、收藏、播放历史和自建歌单云函数",
+  "main": "index.js",
+  "dependencies": {}
+}

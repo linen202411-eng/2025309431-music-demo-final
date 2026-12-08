@@ -1,0 +1,37 @@
+{
+  "bsonType": "object",
+  "required": [
+    "tokenHash",
+    "userId",
+    "createdAt",
+    "expiresAt"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "会话主键"
+    },
+    "tokenHash": {
+      "bsonType": "string",
+      "description": "令牌SHA-256哈希"
+    },
+    "userId": {
+      "bsonType": "string",
+      "foreignKey": "user._id",
+      "description": "会话所属用户"
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "description": "会话创建时间"
+    },
+    "expiresAt": {
+      "bsonType": "timestamp",
+      "description": "会话过期时间"
+    }
+  }
+}

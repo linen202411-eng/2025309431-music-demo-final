@@ -1,0 +1,19 @@
+{
+  "capturedAt": "2026-12-03T06:38:01.842Z",
+  "baseUrl": "http://127.0.0.1:8080",
+  "scenario": "通过浏览器请求拦截将本地MP3请求返回404，触发真实 audio 组件 error 事件",
+  "screenshot": "13_音频错误提示_H5_390.png",
+  "actual": {
+    "errorText": "音频播放失败\n音频资源无法播放（错误码：UNKNOWN）\n重试",
+    "retryVisible": true
+  },
+  "expected": {
+    "errorMessageVisible": true,
+    "retryVisible": true
+  },
+  "pass": true,
+  "expectedBrowserErrors": [
+    "Failed to load because no supported source was found."
+  ],
+  "note": "浏览器会记录一条媒体加载错误，这是本用例主动注入404后的预期结果；应用已转换为页面错误卡片。"
+}

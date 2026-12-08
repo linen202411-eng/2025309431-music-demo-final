@@ -1,0 +1,341 @@
+{
+  "baseUrl": "http://127.0.0.1:8080",
+  "capturedAt": "2026-12-03T06:31:16.955Z",
+  "viewports": [
+    "390x844 @2x",
+    "430x932 @2x"
+  ],
+  "checks": [
+    {
+      "id": "H5-01",
+      "item": "广告倒计时",
+      "actual": "8s 跳过",
+      "pass": true
+    },
+    {
+      "id": "H5-02",
+      "item": "发现页歌单卡片",
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "H5-03",
+      "item": "公共歌单跳转",
+      "actual": "晨读能量站",
+      "pass": true
+    },
+    {
+      "id": "H5-04",
+      "item": "播放时间真实更新",
+      "actual": "00:01\n00:12",
+      "pass": true
+    },
+    {
+      "id": "H5-05",
+      "item": "游客模式提示",
+      "actual": "游客模式 · 数据仅保存在本机",
+      "pass": true
+    },
+    {
+      "id": "H5-06",
+      "item": "登录页表单",
+      "actual": "登录练习账号",
+      "pass": true
+    },
+    {
+      "id": "H5-07",
+      "item": "云歌单登录保护",
+      "actual": "请先登录",
+      "pass": true
+    },
+    {
+      "id": "H5-08",
+      "item": "搜索空结果",
+      "actual": "没有找到相关歌曲，请更换关键词。",
+      "pass": true
+    },
+    {
+      "id": "H5-09",
+      "item": "地图地点数量",
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "H5-10",
+      "item": "注册页表单",
+      "actual": "创建练习账号",
+      "pass": true
+    },
+    {
+      "id": "FIT-01",
+      "item": "390px发现页无横向溢出",
+      "actual": "{\"innerWidth\":390,\"documentScrollWidth\":390,\"bodyScrollWidth\":390,\"horizontalOverflow\":false}",
+      "pass": true
+    },
+    {
+      "id": "FIT-02",
+      "item": "390px地图页无横向溢出",
+      "actual": "{\"innerWidth\":390,\"documentScrollWidth\":390,\"bodyScrollWidth\":390,\"horizontalOverflow\":false}",
+      "pass": true
+    },
+    {
+      "id": "FIT-03",
+      "item": "430px发现页无横向溢出",
+      "actual": "{\"innerWidth\":430,\"documentScrollWidth\":430,\"bodyScrollWidth\":430,\"horizontalOverflow\":false}",
+      "pass": true
+    }
+  ],
+  "records": [
+    {
+      "screenshot": "01_启动广告_H5_390.png",
+      "route": "#/pages/ad/ad",
+      "visibleText": "MUSIC MAP\n8s 跳过\n从校园地点\n发现适合此刻的歌\n广告结束后进入发现页，可继续试听本地歌曲。\n立即进入"
+    },
+    {
+      "screenshot": "02_发现页_H5_390.png",
+      "route": "#/pages/discover/discover",
+      "visibleText": "发现音乐\nMUSIC MAP\n发现音乐\n游客模式：最近播放仅保存在本机\n登录同步\n搜索歌曲 / 歌手\n音乐地图\n推荐歌单\n按业务id关联歌曲\n晨读能量站\n2首歌曲\n图书馆轻声区\n1首歌曲\n林荫慢走线\n2首歌曲\n最近播放\n暂无最近播放，选择一首歌曲开始。"
+    },
+    {
+      "screenshot": "03_公共歌单页_H5_390.png",
+      "route": "#/pages/playlist/playlist?id=pl-morning",
+      "visibleText": "\n歌单详情\n公共推荐歌单\n晨读能量站\n轻快节拍，适合早读与通勤。\n播放全部 · 2首\n1\nSmall Steps\nMUSIC MAP\n2\nNight Flight\nMUSIC MAP"
+    },
+    {
+      "screenshot": "04_播放页_H5_390.png",
+      "route": "#/pages/player/player",
+      "visibleText": "‹\n正在播放\n顺序\nSmall Steps\nMUSIC MAP\n00:00\n00:12\n上一首\n播放\n下一首\n拖动进度时先显示预览，松手后提交seek，seeked确认。"
+    },
+    {
+      "screenshot": "05_播放进度_H5_390.png",
+      "route": "#/pages/player/player",
+      "visibleText": "‹\n正在播放\n顺序\nSmall Steps\nMUSIC MAP\n00:01\n00:12\n上一首\n暂停\n下一首\n拖动进度时先显示预览，松手后提交seek，seeked确认。"
+    },
+    {
+      "screenshot": "06_我的页_游客模式_H5_390.png",
+      "route": "#/pages/my/my",
+      "visibleText": "\n我的音乐\nMY MUSIC\n我的音乐\n登录后可跨设备同步课程练习数据\n游\n游客\n游客模式 · 数据仅保存在本机\n登录\n我的歌单0个\n登录后可创建、修改和删除云端歌单。\n我喜欢的歌曲0首\n暂无收藏，可在歌单或播放页点击心形图标。\n最近播放1首\n清空\nSmall Steps\nMUSIC MAP\n播放\n音乐地图\n查看示例地点并打开对应歌单\n›"
+    },
+    {
+      "screenshot": "07_登录页_H5_390.png",
+      "route": "#/pages/login/login?mode=login",
+      "visibleText": "\n练习账号\nMUSIC CLOUD\n登录练习账号\n账号与云端收藏仅用于课程演示，请勿填写真实密码。\n登录\n注册\n练习账号 必填\n4-20位字母、数字、下划线或短横线\n密码 必填\n6-32位字符\n显示\n注册后，收藏、播放历史和自建歌单会保存到练习用 uniCloud 服务空间。\n登录\n安全说明\n密码仅以 scrypt 加盐哈希保存在云端；日志与页面预览均不输出密码原文。退出登录后，云端个人数据不会自动播放。"
+    },
+    {
+      "screenshot": "08_云歌单登录提示_H5_390.png",
+      "route": "#/pages/my-playlist/my-playlist",
+      "visibleText": "\n我的歌单\nNEW PLAYLIST\n创建云歌单\n歌单保存在 uniCloud，并与当前练习账号绑定。\n请先登录\n云歌单需要登录后才能创建和修改。\n前往登录\n数据说明\n保存成功后才会更新列表。请求使用稳定歌曲 ID，不依赖数组下标；同一账号重复提交会通过 requestId 避免重复创建。"
+    },
+    {
+      "screenshot": "09_搜索空结果_H5_390.png",
+      "route": "#/pages/search/search",
+      "visibleText": "\n搜索歌曲\n搜索\n搜索结果：0首\n没有找到相关歌曲，请更换关键词。"
+    },
+    {
+      "screenshot": "10_音乐地图_H5_390.png",
+      "route": "#/pages/map/map",
+      "visibleText": "\n音乐地图\n显示全部地点\n我的位置\n晨读能量站\n图书馆东侧广场\n打开歌单：晨读能量站\n晨读能量站\n图书馆东侧广场\n图书馆轻声区\n图书馆三层自习区\n林荫慢走线\n校园林荫道"
+    },
+    {
+      "screenshot": "11_发现页_H5_430.png",
+      "route": "#/pages/discover/discover",
+      "visibleText": "\n发现音乐\nMUSIC MAP\n发现音乐\n游客模式：最近播放仅保存在本机\n登录同步\n搜索歌曲 / 歌手\n音乐地图\n推荐歌单\n按业务id关联歌曲\n晨读能量站\n2首歌曲\n图书馆轻声区\n1首歌曲\n林荫慢走线\n2首歌曲\n最近播放\n清空\nSmall Steps\nMUSIC MAP\n播放"
+    },
+    {
+      "screenshot": "12_注册页_H5_430.png",
+      "route": "#/pages/login/login?mode=register",
+      "visibleText": "\n练习账号\nMUSIC CLOUD\n创建练习账号\n账号与云端收藏仅用于课程演示，请勿填写真实密码。\n登录\n注册\n练习账号 必填\n4-20位字母、数字、下划线或短横线\n密码 必填\n6-32位字符\n显示\n确认密码 必填\n请再次输入密码\n注册后，收藏、播放历史和自建歌单会保存到练习用 uniCloud 服务空间。\n注册并登录\n安全说明\n密码仅以 scrypt 加盐哈希保存在云端；日志与页面预览均不输出密码原文。退出登录后，云端个人数据不会自动播放。"
+    }
+  ],
+  "privacyScan": {
+    "terms": [],
+    "hits": [],
+    "note": "页面业务不采集姓名或学号，提交前已做源码和页面文本检查。"
+  },
+  "consoleMessages": [
+    {
+      "type": "error",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "type": "log",
+      "text": "[HMR] Waiting for update signal from WDS..."
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用启动"
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用进入前台"
+    },
+    {
+      "type": "info",
+      "text": "Download the Vue Devtools extension for a better development experience:\nhttps://github.com/vuejs/vue-devtools"
+    },
+    {
+      "type": "error",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "type": "log",
+      "text": "[HMR] Waiting for update signal from WDS..."
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用启动"
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用进入前台"
+    },
+    {
+      "type": "info",
+      "text": "Download the Vue Devtools extension for a better development experience:\nhttps://github.com/vuejs/vue-devtools"
+    },
+    {
+      "type": "error",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "type": "log",
+      "text": "[HMR] Waiting for update signal from WDS..."
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用启动"
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用进入前台"
+    },
+    {
+      "type": "info",
+      "text": "Download the Vue Devtools extension for a better development experience:\nhttps://github.com/vuejs/vue-devtools"
+    },
+    {
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) %o"
+    },
+    {
+      "type": "error",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "type": "log",
+      "text": "[HMR] Waiting for update signal from WDS..."
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用启动"
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用进入前台"
+    },
+    {
+      "type": "info",
+      "text": "Download the Vue Devtools extension for a better development experience:\nhttps://github.com/vuejs/vue-devtools"
+    },
+    {
+      "type": "error",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "type": "log",
+      "text": "[HMR] Waiting for update signal from WDS..."
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用启动"
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用进入前台"
+    },
+    {
+      "type": "info",
+      "text": "Download the Vue Devtools extension for a better development experience:\nhttps://github.com/vuejs/vue-devtools"
+    },
+    {
+      "type": "error",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "type": "log",
+      "text": "[HMR] Waiting for update signal from WDS..."
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用启动"
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用进入前台"
+    },
+    {
+      "type": "info",
+      "text": "Download the Vue Devtools extension for a better development experience:\nhttps://github.com/vuejs/vue-devtools"
+    },
+    {
+      "type": "error",
+      "text": "[system] Map key not configured."
+    },
+    {
+      "type": "error",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "type": "log",
+      "text": "[HMR] Waiting for update signal from WDS..."
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用启动"
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用进入前台"
+    },
+    {
+      "type": "info",
+      "text": "Download the Vue Devtools extension for a better development experience:\nhttps://github.com/vuejs/vue-devtools"
+    },
+    {
+      "type": "error",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "type": "log",
+      "text": "[HMR] Waiting for update signal from WDS..."
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用启动"
+    },
+    {
+      "type": "info",
+      "text": "[music-demo-final] 应用进入前台"
+    },
+    {
+      "type": "info",
+      "text": "Download the Vue Devtools extension for a better development experience:\nhttps://github.com/vuejs/vue-devtools"
+    },
+    {
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) %o"
+    },
+    {
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) %o"
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "summary": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "pageErrorCount": 0
+  }
+}

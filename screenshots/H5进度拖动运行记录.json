@@ -1,0 +1,14 @@
+{
+  "capturedAt": "2026-12-03T06:40:27.157Z",
+  "scenario": "播放约1秒后暂停，再拖动进度条至约62%，等待seeked后读取页面状态",
+  "buttonBeforeDrag": "播放",
+  "buttonAfterDrag": "播放",
+  "timeText": "00:07\n00:12",
+  "screenshot": "14_暂停拖动进度_H5_390.png",
+  "expected": {
+    "remainsPaused": true,
+    "progressChanged": true
+  },
+  "pass": true,
+  "pageErrors": []
+}

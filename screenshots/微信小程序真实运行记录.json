@@ -1,0 +1,224 @@
+{
+  "endpoint": "ws://127.0.0.1:9431",
+  "capturedAt": "2026-12-03T06:32:00.477Z",
+  "environment": {
+    "brand": "devtools",
+    "model": "iPhone 12/13 (Pro)",
+    "system": "iOS 10.0.1",
+    "platform": "devtools",
+    "benchmarkLevel": -1,
+    "pixelRatio": 3,
+    "screenWidth": 390,
+    "screenHeight": 844,
+    "windowWidth": 390,
+    "windowHeight": 844,
+    "statusBarHeight": 47,
+    "safeArea": {
+      "top": 47,
+      "left": 0,
+      "right": 390,
+      "bottom": 810,
+      "width": 390,
+      "height": 763
+    },
+    "language": "zh_CN",
+    "version": "8.0.5",
+    "fontSizeSetting": 16,
+    "SDKVersion": "3.18.1",
+    "host": {
+      "env": "WeChat"
+    },
+    "enableDebug": false,
+    "mode": "default",
+    "deviceOrientation": "portrait",
+    "bluetoothEnabled": true,
+    "locationEnabled": true,
+    "wifiEnabled": true,
+    "albumAuthorized": true,
+    "cameraAuthorized": true,
+    "locationAuthorized": true,
+    "microphoneAuthorized": true,
+    "notificationAuthorized": true,
+    "notificationAlertAuthorized": true,
+    "notificationBadgeAuthorized": true,
+    "notificationSoundAuthorized": true,
+    "phoneCalendarAuthorized": true,
+    "bluetoothAuthorized": true,
+    "locationReducedAccuracy": true,
+    "devicePixelRatio": 3
+  },
+  "checks": [
+    {
+      "id": "WX-01",
+      "item": "启动广告倒计时可见",
+      "expected": "显示剩余秒数和跳过入口",
+      "actual": "5s 跳过",
+      "pass": true
+    },
+    {
+      "id": "WX-02",
+      "item": "发现页首屏与推荐歌单",
+      "expected": "页面打开且至少3个歌单",
+      "actual": "歌单数=3",
+      "pass": true
+    },
+    {
+      "id": "WX-03",
+      "item": "公共歌单详情",
+      "expected": "显示歌单标题与歌曲列表",
+      "actual": "晨读能量站",
+      "pass": true
+    },
+    {
+      "id": "WX-04",
+      "item": "歌曲选择后进入播放页",
+      "expected": "播放页显示已选歌曲",
+      "actual": "Small Steps",
+      "pass": true
+    },
+    {
+      "id": "WX-05",
+      "item": "播放进度真实更新",
+      "expected": "播放2秒后当前时间不为00:00",
+      "actual": "00:0200:12",
+      "pass": true
+    },
+    {
+      "id": "WX-06",
+      "item": "游客模式与本地数据提示",
+      "expected": "显示游客模式",
+      "actual": "游客模式 · 数据仅保存在本机",
+      "pass": true
+    },
+    {
+      "id": "WX-07",
+      "item": "登录表单打开",
+      "expected": "登录表单可见",
+      "actual": "登录练习账号",
+      "pass": true
+    },
+    {
+      "id": "WX-08",
+      "item": "登录与注册模式切换",
+      "expected": "显示创建练习账号",
+      "actual": "创建练习账号",
+      "pass": true
+    },
+    {
+      "id": "WX-09",
+      "item": "未登录访问云歌单保护",
+      "expected": "显示请先登录",
+      "actual": "请先登录",
+      "pass": true
+    },
+    {
+      "id": "WX-10",
+      "item": "搜索无结果提示",
+      "expected": "显示无结果说明",
+      "actual": "没有找到相关歌曲，请更换关键词。",
+      "pass": true
+    },
+    {
+      "id": "WX-11",
+      "item": "音乐地图示例地点",
+      "expected": "至少3个地点且默认选中1个",
+      "actual": "地点数=3，当前=晨读能量站",
+      "pass": true
+    }
+  ],
+  "records": [
+    {
+      "screenshot": "微信小程序_01_启动广告.png",
+      "route": "pages/ad/ad",
+      "query": {},
+      "dataText": "{\"ads\":[{\"id\":1,\"image\":\"/static/ads/1.png\"},{\"id\":2,\"image\":\"/static/ads/2.png\"},{\"id\":3,\"image\":\"/static/ads/3.png\"}],\"current\":1,\"remainingSeconds\":5,\"deadlineAt\":1796279473512,\"timer\":611,\"isLeaving\":false,\"topbarTop\":91,\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"__webviewId__\":25}"
+    },
+    {
+      "screenshot": "微信小程序_02_发现页.png",
+      "route": "pages/discover/discover",
+      "query": {},
+      "dataText": "{\"playlists\":[{\"id\":\"pl-morning\",\"title\":\"晨读能量站\",\"description\":\"轻快节拍，适合早读与通勤。\",\"cover\":\"/static/images/morning.png\",\"trackIds\":[\"t-small-steps\",\"t-night-flight\"]},{\"id\":\"pl-library\",\"title\":\"图书馆轻声区\",\"description\":\"低音量环境，保持专注。\",\"cover\":\"/static/images/night.png\",\"trackIds\":[\"t-night-flight\"]},{\"id\":\"pl-forest\",\"title\":\"林荫慢走线\",\"description\":\"适合傍晚散步和放松。\",\"cover\":\"/static/images/forest.png\",\"trackIds\":[\"t-slow-walk\",\"t-small-steps\"]}],\"banners\":[{\"id\":1,\"image\":\"/static/banners/banner1.jpg\"},{\"id\":2,\"image\":\"/static/banners/banner3.jpg\"},{\"id\":3,\"image\":\"/static/banners/banner6.jpg\"}],\"history\":[{\"id\":\"t-night-flight\",\"title\":\"Night Flight\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/night.png\",\"audio\":\"/static/audio/night-flight.mp3\",\"duration\":8},{\"id\":\"t-small-steps\",\"title\":\"Small Steps\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/morning.png\",\"audio\":\"/static/audio/small-steps.mp3\",\"duration\":18}],\"cloudMode\":false,\"username\":\"\",\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"accountLabel\":\"游客模式：最近播放仅保存在本机\",\"$root\":{\"l0\":[{\"$orig\":{\"id\":\"pl-morning\",\"title\":\"晨读能量站\",\"description\":\"轻快节拍，适合早读与通勤。\",\"cover\":\"/static/images/morning.png\",\"trackIds\":[\"t-small-steps\",\"t-night-flight\"]},\"g0\":2},{\"$orig\":{\"id\":\"pl-library\",\"title\":\"图书馆轻声区\",\"description\":\"低音量环境，保持专注。\",\"cover\":\"/static/images/night.png\",\"trackIds\":[\"t-night-flight\"]},\"g0\":1},{\"$orig\":{\"id\":\"pl-forest\",\"title\":\"林荫慢走线\",\"description\":\"适合傍晚散步和放松。\",\"cover\":\"/static/images/forest.png\",\"trackIds\":[\"t-slow-walk\",\"t-small-steps\"]},\"g0\":2}],\"g1\":2,\"g2\":2},\"__webviewId__\":26}"
+    },
+    {
+      "screenshot": "微信小程序_03_公共歌单页.png",
+      "route": "pages/playlist/playlist",
+      "query": {
+        "id": "pl-morning"
+      },
+      "dataText": "{\"playlistId\":\"pl-morning\",\"source\":\"public\",\"playlist\":{\"id\":\"pl-morning\",\"title\":\"晨读能量站\",\"description\":\"轻快节拍，适合早读与通勤。\",\"cover\":\"/static/images/morning.png\",\"trackIds\":[\"t-small-steps\",\"t-night-flight\"]},\"loading\":false,\"errorMessage\":\"\",\"favoriteIds\":[],\"favoriteBusyId\":\"\",\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"isCloud\":false,\"playlistTracks\":[{\"id\":\"t-small-steps\",\"title\":\"Small Steps\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/morning.png\",\"audio\":\"/static/audio/small-steps.mp3\",\"duration\":18},{\"id\":\"t-night-flight\",\"title\":\"Night Flight\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/night.png\",\"audio\":\"/static/audio/night-flight.mp3\",\"duration\":8}],\"$root\":{\"g0\":2,\"g1\":2,\"l0\":[{\"$orig\":{\"id\":\"t-small-steps\",\"title\":\"Small Steps\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/morning.png\",\"audio\":\"/static/audio/small-steps.mp3\",\"duration\":18},\"m0\":false},{\"$orig\":{\"id\":\"t-night-flight\",\"title\":\"Night Flight\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/night.png\",\"audio\":\"/static/audio/night-flight.mp3\",\"duration\":8},\"m0\":false}]},\"__webviewId__\":27}"
+    },
+    {
+      "screenshot": "微信小程序_04_播放页.png",
+      "route": "pages/player/player",
+      "query": {},
+      "dataText": "{\"currentTrack\":{\"id\":\"t-small-steps\",\"title\":\"Small Steps\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/morning.png\",\"audio\":\"/static/audio/small-steps.mp3\",\"duration\":18},\"isPlaying\":false,\"currentTime\":0,\"duration\":12,\"displayTime\":0,\"audioError\":\"\",\"playbackMode\":\"sequence\",\"isFavorite\":false,\"favoriteBusy\":false,\"navTop\":91,\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"playbackModeText\":\"顺序\",\"$root\":{\"g0\":12,\"m0\":\"00:00\",\"m1\":\"00:12\"},\"__webviewId__\":28}"
+    },
+    {
+      "screenshot": "微信小程序_05_播放进度.png",
+      "route": "pages/player/player",
+      "query": {},
+      "dataText": "{\"currentTrack\":{\"id\":\"t-small-steps\",\"title\":\"Small Steps\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/morning.png\",\"audio\":\"/static/audio/small-steps.mp3\",\"duration\":18},\"isPlaying\":true,\"currentTime\":2.0586666666666815,\"duration\":12,\"displayTime\":2.0586666666666815,\"audioError\":\"\",\"playbackMode\":\"sequence\",\"isFavorite\":false,\"favoriteBusy\":false,\"navTop\":91,\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"playbackModeText\":\"顺序\",\"$root\":{\"g0\":12,\"m0\":\"00:02\",\"m1\":\"00:12\"},\"__webviewId__\":28}"
+    },
+    {
+      "screenshot": "微信小程序_06_我的页_游客模式.png",
+      "route": "pages/my/my",
+      "query": {},
+      "dataText": "{\"favorites\":[],\"history\":[{\"id\":\"t-small-steps\",\"title\":\"Small Steps\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/morning.png\",\"audio\":\"/static/audio/small-steps.mp3\",\"duration\":18},{\"id\":\"t-night-flight\",\"title\":\"Night Flight\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/night.png\",\"audio\":\"/static/audio/night-flight.mp3\",\"duration\":8}],\"customPlaylists\":[],\"cloudMode\":false,\"username\":\"游客\",\"loading\":false,\"cloudError\":\"\",\"busyFavoriteId\":\"\",\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"userInitial\":\"游\",\"modeNote\":\"登录后可跨设备同步课程练习数据\",\"$root\":{\"g0\":0,\"g1\":0,\"l0\":null,\"g3\":0,\"g4\":0,\"g5\":2,\"g6\":2,\"g7\":2},\"__webviewId__\":29}"
+    },
+    {
+      "screenshot": "微信小程序_07_登录页.png",
+      "route": "pages/login/login",
+      "query": {
+        "mode": "login"
+      },
+      "dataText": "{\"mode\":\"login\",\"form\":{\"username\":\"\",\"password\":\"\",\"confirmPassword\":\"\"},\"showPassword\":false,\"submitting\":false,\"errorMessage\":\"\",\"redirect\":\"\",\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"__webviewId__\":30}"
+    },
+    {
+      "screenshot": "微信小程序_08_注册页.png",
+      "route": "pages/login/login",
+      "query": {
+        "mode": "login"
+      },
+      "dataText": "{\"mode\":\"register\",\"form\":{\"username\":\"\",\"password\":\"\",\"confirmPassword\":\"\"},\"showPassword\":false,\"submitting\":false,\"errorMessage\":\"\",\"redirect\":\"\",\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"__webviewId__\":30}"
+    },
+    {
+      "screenshot": "微信小程序_09_云歌单登录提示.png",
+      "route": "pages/my-playlist/my-playlist",
+      "query": {},
+      "dataText": "{\"tracks\":[{\"id\":\"t-small-steps\",\"title\":\"Small Steps\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/morning.png\",\"audio\":\"/static/audio/small-steps.mp3\",\"duration\":18},{\"id\":\"t-night-flight\",\"title\":\"Night Flight\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/night.png\",\"audio\":\"/static/audio/night-flight.mp3\",\"duration\":8},{\"id\":\"t-slow-walk\",\"title\":\"Slow Walk\",\"artist\":\"MUSIC MAP\",\"cover\":\"/static/images/forest.png\",\"audio\":\"/static/audio/slow-walk.mp3\",\"duration\":7}],\"playlistId\":\"\",\"requestId\":\"playlist-mx76fsm5-qfpcuast\",\"form\":{\"title\":\"\",\"description\":\"\"},\"selectedIds\":[],\"loggedIn\":false,\"loading\":false,\"saving\":false,\"deleting\":false,\"errorMessage\":\"\",\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"isEdit\":false,\"$root\":{\"g0\":null,\"g1\":null,\"l0\":null},\"__webviewId__\":31}"
+    },
+    {
+      "screenshot": "微信小程序_10_搜索空结果.png",
+      "route": "pages/search/search",
+      "query": {},
+      "dataText": "{\"keyword\":\"不存在的歌曲\",\"results\":[],\"searched\":true,\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"emptyMessage\":\"没有找到相关歌曲，请更换关键词。\",\"$root\":{\"g0\":0,\"g1\":true},\"__webviewId__\":32}"
+    },
+    {
+      "screenshot": "微信小程序_11_音乐地图.png",
+      "route": "pages/map/map",
+      "query": {},
+      "dataText": "{\"places\":[{\"markerId\":1,\"id\":\"place-morning\",\"name\":\"晨读能量站\",\"address\":\"图书馆东侧广场\",\"latitude\":26.0745,\"longitude\":119.2965,\"playlistId\":\"pl-morning\"},{\"markerId\":2,\"id\":\"place-library\",\"name\":\"图书馆轻声区\",\"address\":\"图书馆三层自习区\",\"latitude\":26.0715,\"longitude\":119.2985,\"playlistId\":\"pl-library\"},{\"markerId\":3,\"id\":\"place-forest\",\"name\":\"林荫慢走线\",\"address\":\"校园林荫道\",\"latitude\":26.0765,\"longitude\":119.301,\"playlistId\":\"pl-forest\"}],\"selectedPlace\":{\"markerId\":1,\"id\":\"place-morning\",\"name\":\"晨读能量站\",\"address\":\"图书馆东侧广场\",\"latitude\":26.0745,\"longitude\":119.2965,\"playlistId\":\"pl-morning\"},\"center\":{\"latitude\":26.0745,\"longitude\":119.298},\"markers\":[{\"id\":1,\"latitude\":26.0745,\"longitude\":119.2965,\"title\":\"晨读能量站\",\"iconPath\":\"/static/map/music-pin.png\",\"width\":32,\"height\":40},{\"id\":2,\"latitude\":26.0715,\"longitude\":119.2985,\"title\":\"图书馆轻声区\",\"iconPath\":\"/static/map/music-pin.png\",\"width\":32,\"height\":40},{\"id\":3,\"latitude\":26.0765,\"longitude\":119.301,\"title\":\"林荫慢走线\",\"iconPath\":\"/static/map/music-pin.png\",\"width\":32,\"height\":40}],\"locationError\":\"\",\"pageActive\":true,\"locationRequestId\":0,\"vueId\":\"\",\"scopedSlotsCompiler\":\"\",\"vueSlots\":[],\"selectedPlaylistTitle\":\"晨读能量站\",\"__webviewId__\":33}"
+    }
+  ],
+  "privacyScan": {
+    "terms": [],
+    "hits": [],
+    "note": "页面业务不采集姓名或学号，提交前已做源码和页面文本检查。"
+  },
+  "environmentLimitations": [
+    {
+      "item": "定位拒绝流程",
+      "status": "待验证",
+      "reason": "当前微信开发者工具自动化 SDK 无法稳定注入 uni.getLocation 拒绝回调；页面已实现错误提示与重试逻辑。"
+    }
+  ],
+  "exceptions": [],
+  "consoleErrors": [],
+  "summary": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "exceptionCount": 0,
+    "consoleErrorCount": 0
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "bsonType": "object",
+  "required": [
+    "ownerId",
+    "requestId",
+    "title",
+    "description",
+    "trackIds",
+    "createdAt",
+    "updatedAt"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "歌单主键"
+    },
+    "ownerId": {
+      "bsonType": "string",
+      "foreignKey": "user._id",
+      "description": "所属用户，由云函数写入"
+    },
+    "requestId": {
+      "bsonType": "string",
+      "maxLength": 100,
+      "description": "客户端请求标识，用于防止重复新增"
+    },
+    "title": {
+      "bsonType": "string",
+      "minLength": 1,
+      "maxLength": 30,
+      "description": "歌单名称"
+    },
+    "description": {
+      "bsonType": "string",
+      "maxLength": 100,
+      "description": "歌单简介"
+    },
+    "trackIds": {
+      "bsonType": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "description": "歌曲业务ID数组"
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "description": "创建时间"
+    },
+    "updatedAt": {
+      "bsonType": "timestamp",
+      "description": "最后修改时间"
+    }
+  }
+}

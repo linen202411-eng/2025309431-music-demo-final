@@ -1,0 +1,44 @@
+{
+  "bsonType": "object",
+  "required": [
+    "username",
+    "passwordHash",
+    "passwordSalt",
+    "createdAt",
+    "updatedAt"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "用户主键"
+    },
+    "username": {
+      "bsonType": "string",
+      "minLength": 4,
+      "maxLength": 20,
+      "pattern": "^[A-Za-z0-9_-]{4,20}$",
+      "description": "练习账号"
+    },
+    "passwordHash": {
+      "bsonType": "string",
+      "description": "scrypt加盐哈希值"
+    },
+    "passwordSalt": {
+      "bsonType": "string",
+      "description": "随机盐值"
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "description": "注册时间"
+    },
+    "updatedAt": {
+      "bsonType": "timestamp",
+      "description": "最后修改时间"
+    }
+  }
+}
