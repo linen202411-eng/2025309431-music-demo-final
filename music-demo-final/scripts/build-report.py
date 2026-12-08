@@ -352,6 +352,10 @@ set_paragraph_text(
     paragraphs[27],
     "模块按“页面展示、共享状态、业务数据、云端访问”四层划分：页面只负责交互与展示；common/audio-bus.js 统一管理音频实例；common/store.js 统一管理收藏、最近播放和登录态镜像；common/cloud.js 只封装云函数调用；uniCloud-aliyun/music_service 负责身份校验、参数校验、ownerId 归属检查和数据读写。"
 )
+set_paragraph_text(
+    paragraphs[29],
+    "按本项目实际实现列出核心功能、关键技术点、代码位置和运行证据，覆盖正常操作、边界输入与异常恢复。"
+)
 
 # 交互与数据流图。
 before = paragraphs[24]._p
@@ -788,5 +792,14 @@ for table in doc.tables:
                         set_run_font(run, size=run.font.size.pt if run.font.size else 8.8)
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+# 兜底清理模板中的示例文字，避免因模板修订标记导致固定段落索引失效。
+for paragraph in doc.paragraphs:
+    if "按设计与需求任务书" in paragraph.text:
+        set_paragraph_text(
+            paragraph,
+            "按本项目实际实现列出核心功能、关键技术点、代码位置和运行证据，覆盖正常操作、边界输入与异常恢复。",
+        )
+
 doc.save(str(OUTPUT))
 print(OUTPUT)
